@@ -1,0 +1,45 @@
+.footer {
+  background: var(--primary-color);
+  color: var(--white);
+  padding: var(--spacing-md) 0;
+  text-align: center;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quickLinks {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.quickLinks a {
+  color: var(--white);
+  text-decoration: none;
+  transition: color 0.3s;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.quickLinks a:hover {
+  color: var(--secondary-color);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  
+  .quickLinks {
+    flex-direction: column;
+    text-align: center;
+  }
+}

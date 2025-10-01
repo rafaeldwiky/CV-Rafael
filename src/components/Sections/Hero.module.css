@@ -1,0 +1,84 @@
+.hero {
+  padding: 6rem 0 var(--spacing-lg);
+  background: linear-gradient(135deg, var(--light-bg), var(--white));
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+  text-align: center;
+}
+
+.heroContent h1 {
+  font-size: 3rem;
+  margin: var(--spacing-sm) 0;
+  color: var(--primary-color);
+}
+
+.heroContent h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--secondary-color);
+}
+
+.heroContent p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto var(--spacing-md);
+  color: var(--gray);
+  line-height: 1.8;
+}
+
+.profileImage {
+  margin-bottom: var(--spacing-md);
+}
+
+.image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--primary-color);
+}
+
+.ctaButton {
+  background: var(--secondary-color);
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+.ctaButton:hover {
+  background: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 {
+    font-size: 2rem;
+  }
+  
+  .heroContent h2 {
+    font-size: 1.2rem;
+  }
+  
+  .imagePlaceholder {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .heroContent p {
+    font-size: 1rem;
+  }
+}

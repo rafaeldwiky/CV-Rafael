@@ -1,0 +1,131 @@
+.experience {
+  padding: var(--spacing-lg) 0;
+  background: var(--white);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+  color: var(--primary-color);
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: var(--secondary-color);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: var(--spacing-md);
+  width: 50%;
+}
+
+.timelineItem:nth-child(odd) {
+  left: 0;
+  padding-right: var(--spacing-md);
+}
+
+.timelineItem:nth-child(even) {
+  left: 50%;
+  padding-left: var(--spacing-md);
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: var(--secondary-color);
+  border-radius: 50%;
+  top: 0;
+  border: 3px solid var(--white);
+  box-shadow: 0 0 0 3px var(--secondary-color);
+}
+
+.timelineItem:nth-child(odd)::before {
+  right: -10px;
+}
+
+.timelineItem:nth-child(even)::before {
+  left: -10px;
+}
+
+.timelineContent {
+  background: var(--light-bg);
+  padding: var(--spacing-sm);
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.timelineContent:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.timelineContent h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.timelineContent h4 {
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.period {
+  background: var(--secondary-color);
+  color: var(--white);
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: var(--spacing-sm);
+}
+
+.timelineContent p {
+  margin-top: var(--spacing-sm);
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .timelineItem {
+    width: 100% !important;
+    left: 0 !important;
+    padding-left: 50px !important;
+    padding-right: 0 !important;
+  }
+  
+  .timelineItem::before {
+    left: 10px !important;
+  }
+  
+  .sectionTitle {
+    font-size: 2rem;
+  }
+}
